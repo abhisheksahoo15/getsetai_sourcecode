@@ -40,7 +40,7 @@ export const Route = createFileRoute("/digital-library")({
 
 interface Author {
   name: string;
-  email: string;
+  email?: string;
   role: "Corresponding" | "Co-Author" | "Guide / Faculty";
   details?: string;
 }
@@ -165,11 +165,13 @@ const PAPERS: ResearchPaper[] = [
     title:
       "AI Resume Screening System: An Explainable NLP and Weighted Multi-Criteria Framework for Automated Candidate Shortlisting",
     domain: "Artificial Intelligence & Machine Learning",
-    institution: "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh (Affiliated to CSVTU Bhilai)",
+    institution:
+      "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh (Affiliated to CSVTU Bhilai)",
     state: "Chhattisgarh",
     city: "Bhilai",
     guide: "Mr. Ankit Katakwar, Assistant Professor (AI & AIML)",
-    department: "B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+    department:
+      "B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
     submittedOn: "November 23, 2026",
     publishedOn: "25th November 2026",
     authors: [
@@ -218,6 +220,384 @@ const PAPERS: ResearchPaper[] = [
     ],
     pdfUrl: "https://drive.google.com/open?id=1WxaEixZJzrD6E2dqlkV7Z5TbVpyfAatQ",
   },
+  {
+    id: "GSA-2026-004",
+    title:
+      "Smart Community Management System: A Web-Based Platform for Resident Services, Security and Community Administration",
+    domain: "Computer Science & Engineering",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Dr. Sonu Agarwal",
+    department: "Computer Science and Engineering",
+    submittedOn: "November 23, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "B. Bharadwaj",
+        email: "bharadwajofficial21@gmail.com",
+        role: "Corresponding",
+        details: "University Roll No.: 301410924301",
+      },
+      {
+        name: "Chaitanya Sahu",
+        email: "chaitanyasahu13604@gmail.com",
+        role: "Co-Author",
+        details: "University Roll No.: 301410923040",
+      },
+      {
+        name: "Ankita Dhruv",
+        email: "ankitadhruv11a@gmail.com",
+        role: "Co-Author",
+        details: "University Roll No.: 301410923017",
+      },
+      {
+        name: "Sahil Vishwakarma",
+        email: "Sahilvishwakarma8319@gmail.com",
+        role: "Co-Author",
+        details: "University Roll No.: 301410923088",
+      },
+      {
+        name: "Dr. Sonu Agarwal",
+        email: "sonuagrawal@sspubhilai.com",
+        role: "Guide / Faculty",
+        details: "Project Guide",
+      },
+    ],
+    abstract:
+      "Residential societies, apartment complexes and gated communities still depend heavily on paper registers, notice boards, phone calls and messaging groups for daily administration. This causes delayed complaint resolution, poor visitor tracking, missed maintenance payments and a lack of transparency between residents and the management committee. In this research, we present the design and implementation of a Smart Community Management System (SCMS), a centralized web-based platform that brings resident management, complaint handling, visitor and security management, maintenance billing, notice broadcasting, facility booking, emergency alerts and reporting into a single application. The system follows a three-tier architecture with role-based access control for four types of users: administrator, resident, security guard and service staff. The paper describes the requirement analysis, system architecture, database design, module workflow and testing strategy of the proposed system, and compares it with the conventional manual approach. The proposed system is expected to reduce complaint turnaround time, improve visitor traceability and make financial records transparent and auditable.",
+    keywords: [
+      "smart community",
+      "community management",
+      "role-based access control",
+      "visitor management",
+      "complaint management",
+      "web application",
+      "digital governance",
+      "Panchayat",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1JdTVLOC9eSxIFv0sMCMipBKbYWBJ93W5",
+  },
+  {
+    id: "GSA-2026-005",
+    title: "AI-POWERED SEO AUTOMATION PLATFORM",
+    domain: "Computer Science & Engineering",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Durg",
+    department: "Department of Computer Science and Engineering (AI & ML)",
+    submittedOn: "December 7, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Rajeev Kumar Yadav",
+        email: "rajeevkumaryadavrs873@gmail.com",
+        role: "Corresponding",
+        details: "Roll No.: 301410923081 | Enrollment No.: CD7666",
+      },
+      {
+        name: "Sagar Sahu",
+        email: "sagarsahu29665@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301410923087 | Enrollment No.: CD7693",
+      },
+      {
+        name: "Vashu Kumar Nishad",
+        email: "vashukumar88727@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301410923120 | Enrollment No.: CD7667",
+      },
+      {
+        name: "Suraj Dewangan",
+        email: "surajdewangan704@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301410923106 | Enrollment No.: CD7681",
+      },
+    ],
+    abstract:
+      "Search engine optimization (SEO) involves technical inspection, content planning, performance measurement and reporting. This paper presents Aurify, a web-based SEO automation platform implemented using PHP, MySQL, HTML, CSS and JavaScript. The application combines rule-based website auditing, Google PageSpeed Insights requests, AI-assisted keyword, metadata and blog generation, structured data generation, canonical checking, image processing and competitor analysis. A static review of the supplied source archive identifies the implemented workflows, scoring rules, persistence mechanisms and integration boundaries. Although several controllers retain Gemini-related names, their content-generation requests use OpenAI. Competitor analysis combines language-model suggestions with simulated and fallback data, which cannot be treated as verified market measurements. The contribution is an integrated decision-support architecture rather than a new trained AI model. No live benchmark or ranking improvement is claimed. A reproducible evaluation plan is proposed to assess correctness, performance and usefulness.",
+    keywords: [
+      "SEO automation",
+      "artificial intelligence",
+      "technical SEO",
+      "website audit",
+      "PHP",
+      "MySQL",
+      "content generation",
+      "PageSpeed Insights",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1mo3qAlyZn9WCH5R4rE5jvR7nKhi1_FiE",
+  },
+  {
+    id: "GSA-2026-006",
+    title:
+      "AI Code Review Assistant: A Hybrid Static-Analysis and LLM Framework for Explainable, Mentor-Style Java and C++ Code Review",
+    domain: "Computer Science & Engineering",
+    institution:
+      "Shri Shankaracharya Technical Campus (affiliated to CSV Technical University), Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Prof. Tinam Agrawal (Project Guide)",
+    department: "Department of Computer Science and Engineering",
+    submittedOn: "December 9, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Shriyanshi Sinha",
+        email: "shriyanshisinha@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Seema Sahu",
+        email: "seema.sahu00001@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Kavita Kumari",
+        email: "kavitakr2130@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Piyusha Sahu",
+        email: "piyusha6267@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Prof. Tinam Agrawal",
+        role: "Guide / Faculty",
+        details: "Project Guide",
+      },
+    ],
+    abstract:
+      "Manual code review is slow and inconsistent, while LLM-only reviewers can be unverifiable, can hallucinate, and are exposed to prompt injection. This paper presents AI Code Review Assistant, a web platform that combines deterministic static analysis (a JavaParser AST analyzer for Java; compiler-assisted syntax verification and heuristic checks for C++17), runtime execution validation and a large language model (LLM) review layer. A Spring Boot backend routes each request by language, runs the analyzers and a compile-and-run execution engine with time limits and hidden test cases, and calls a Gemini-based adapter that returns schema-validated JSON, fails over from a primary to a backup API key, and finally falls back to a deterministic adapter. Deterministic findings are treated as ground truth: AI output may enrich them but can never delete or override them. Syntax is reported as a tri-state verdict (VALID, INVALID, UNAVAILABLE) so that code that could not be verified is never reported as invalid. Each review yields line-level findings, a transparent multi-dimensional score with a documented weighted aggregate, edge-case test suggestions and progressive mentor-style hints. We describe the architecture and algorithms, evaluate behaviour with an automated JUnit scenario suite and two worked scoring examples, and discuss limitations, including heuristic rules and the need for sandboxed execution.",
+    keywords: [
+      "automated code review",
+      "static analysis",
+      "large language models",
+      "JavaParser",
+      "C++",
+      "software quality",
+      "explainable feedback",
+      "programming education",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1yrQWRV9CHZJkz6KCD00zqwys1Q8rFQvO",
+  },
+  {
+    id: "GSA-2026-007",
+    title: "AI Smart Attendance System Using Face Recognition",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Prof. Snehal Goverdhan",
+    department: "Department of Computer Science and Engineering",
+    submittedOn: "December 11, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Arth Chouhan",
+        email: "arthchouhan1@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Ankit Sharma",
+        email: "ankitanurag2324@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Amol Verma",
+        email: "amolverma03@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Gaurav Tiwari",
+        email: "gauravtiwari.18gt@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Prof. Snehal Goverdhan",
+        role: "Guide / Faculty",
+        details: "Project Guide",
+      },
+    ],
+    abstract:
+      "Traditional attendance tracking methods—such as manual roll calls, paper registers, and RFID swipe cards—are time-consuming, error-prone, and vulnerable to proxy attendance. While standard face recognition automates identity verification, static recognition alone cannot distinguish a live human from a printed photograph or smartphone screen replay. This paper presents an AI Smart Attendance System functioning as a Biometric Access Gateway and Anti-Spoof Shield built in Python. The system captures live camera frames using OpenCV, enforces EXIF orientation correction and Laplacian blur filtering, and computes 128-dimensional facial embeddings via dlib and the face_recognition library. To defend against presentation attacks, an active Eye Aspect Ratio (EAR) blink challenge verifies real-time user presence before logging attendance. Verified records, bcrypt-hashed credentials, threat logs, and spoof evidence screenshots are stored in a structured MySQL (InnoDB) database via PyMySQL, paired with a Tkinter/TTK kiosk interface and hands-free voice assistance using SpeechRecognition and pyttsx3.",
+    keywords: [
+      "Smart Attendance System",
+      "Facial Recognition",
+      "dlib",
+      "128-D Face Embedding",
+      "Active Liveness Detection",
+      "Eye Aspect Ratio (EAR)",
+      "Anti-Spoofing",
+      "MySQL",
+      "bcrypt",
+      "Voice Assistance",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=11IrHhU_J1nmrbVhzqNvL8ymw8BgWe2Z-",
+  },
+  {
+    id: "GSA-2026-008",
+    title: "An AI-Powered Code Generator Platform for Beginner-Friendly Programming",
+    domain: "Computer Science & Engineering",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Prof. Abhishek Kumar Dewangan",
+    department: "Department of Computer Science and Engineering",
+    submittedOn: "December 11, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Ch Abhishek",
+        email: "ch.abhishek897@gmail.com",
+        role: "Corresponding",
+        details: "Roll No.: 301402224304",
+      },
+      {
+        name: "Umang Rathod",
+        email: "umangr439@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301402223252",
+      },
+      {
+        name: "Sonal Yadav",
+        email: "crudecranks@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301402224312",
+      },
+      {
+        name: "Ronit Deshmukh",
+        email: "ronitdeshmukh25@gmail.com",
+        role: "Co-Author",
+        details: "Roll No.: 301402223187",
+      },
+      {
+        name: "Prof. Abhishek Kumar Dewangan",
+        role: "Guide / Faculty",
+        details: "Project Guide",
+      },
+    ],
+    abstract:
+      "Beginner programmers often understand a problem in everyday language but find it difficult to convert the problem into syntactically correct and logically sound source code. They may need to consult multiple tutorials, compare language-specific examples, and use a separate compiler before they can verify a solution. This paper presents PromptForge AI, a web-based AI code-generation platform intended to assist learners with introductory programming tasks. The system supports four selectable programming languages: C, C++, Python, and Java. A React and Vite client collects the user's problem description and language selection, while a Node.js and Express backend communicates with the Groq application programming interface (API). The intended response is organized into source code, a plain-language explanation, and illustrative test cases. A Programiz online-compiler link is provided to support external execution and manual verification. This paper describes the system requirements, architecture, request workflow, implementation approach, and a test methodology for evaluating language adherence, executable correctness, explanation quality, response latency, and usability. Since no controlled benchmark results were provided, the paper does not claim measured accuracy improvements or learning gains.",
+    keywords: [
+      "Artificial Intelligence",
+      "Automatic Code Generation",
+      "Large Language Models",
+      "Programming Education",
+      "Natural Language Processing",
+      "Software Engineering",
+      "PromptForge AI",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1FbjZ_2JjCpPIOlUt9ydpwITSypTFUKNX",
+  },
+  {
+    id: "GSA-2026-009",
+    title: "AI-Based Network Traffic Analysis and Anomaly Detection System",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Prof. Prageet Bajpayee",
+    department: "Department of Computer Science and Engineering",
+    submittedOn: "December 11, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Saket Raj Tiwari",
+        email: "saketrajtiwari2003@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Upendra Kumar Yadav",
+        email: "upendra.yadav.sstc@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Chhatrapati Sahu",
+        email: "chhatrapatisahu09@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Rahul Kumar Verma",
+        email: "rahulverma05519@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Prof. Prageet Bajpayee",
+        role: "Guide / Faculty",
+        details: "Project Guide",
+      },
+    ],
+    abstract:
+      "Every second, millions of data packets move across college, office, and home networks. Because over 90% of today's internet traffic is encrypted (locked using HTTPS/TLS for user privacy), traditional security tools can no longer open packets to read inside them and find viruses or hackers. Furthermore, modern cyberattackers constantly change network ports and launch brand-new attacks that bypass standard firewalls. This research paper presents a simple, fast, and smart AI-Based Network Traffic Analysis and Anomaly Detection System built with Python. Instead of reading private messages, our system studies network behavior—such as packet speed, file sizes, and time gaps between packets. It combines two AI models: (1) a fast LightGBM classifier to spot known attacks like DDoS and Port Scans, and (2) an Autoencoder neural network that learns normal internet habits to catch unknown zero-day attacks. Tested on the CIC-IDS2017 dataset, our system achieves 99.5% accuracy in under 0.62 milliseconds per connection.",
+    keywords: [
+      "Network Traffic Analysis",
+      "Anomaly Detection",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "LightGBM",
+      "Autoencoder",
+      "Python",
+      "Cyber Security",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1TTg4dLiQLRaSj2mT6ufJgoE21Aplvfbe",
+  },
+  {
+    id: "GSA-2026-010",
+    title: "DESIGN AND DEVELOPMENT OF AN AI-POWERED NATURAL LANGUAGE TO CODE GENERATION SYSTEM",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus (SSTC), Bhilai, Chhattisgarh, India",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    guide: "Rajshree Lanjewar (Faculty, Computer Science and Engineering)",
+    department: "Department of Computer Science and Engineering",
+    submittedOn: "December 11, 2026",
+    publishedOn: "12th December 2026",
+    authors: [
+      {
+        name: "Vanshika Singh Sengar",
+        email: "vanshikasinghsengar3@gmail.com",
+        role: "Corresponding",
+        details: "Student, Computer Science and Engineering",
+      },
+      {
+        name: "Ankit Dewangan",
+        email: "fakeidtimepass123@gmail.com",
+        role: "Co-Author",
+        details: "Student, Computer Science and Engineering",
+      },
+      {
+        name: "Chanchal Bajaj",
+        email: "chanchalbajaj59@gmail.com",
+        role: "Co-Author",
+        details: "Student, Computer Science and Engineering",
+      },
+      {
+        name: "Sumitra Kumari",
+        email: "sumitrakr29@gmail.com",
+        role: "Co-Author",
+        details: "Student, Computer Science and Engineering",
+      },
+      {
+        name: "Rajshree Lanjewar",
+        role: "Guide / Faculty",
+        details: "Faculty, Computer Science and Engineering",
+      },
+    ],
+    abstract:
+      "Software development requires a programmer to interpret a requirement, translate it into a sequence of logical steps, express those steps using a programming language, and verify the resulting program. This process can be challenging for beginners and time-consuming for developers performing routine implementation tasks. Recent generative artificial intelligence systems make it possible to request candidate source code using natural-language instructions. This paper presents the design, development, and preliminary evaluation of an AI-powered Natural Language to Code Generation System. The application provides a user-facing workflow in which a user enters a programming requirement in ordinary language, submits it through the application, and receives AI-generated source code for review. The project is motivated by Idrisov and Schlippe (2024), who evaluated AI-generated programs for correctness, efficiency, and maintainability and identified further investigation of complete software solutions and integration into software-development workflows as future directions. The present project addresses an application-level aspect of that direction by implementing a practical interface for requesting generated code. A preliminary evaluation used 10 test cases. Nine requests produced a successful response (90%). Of the nine generated program responses, seven were assessed as correct and two as incorrect, giving an observed correctness rate of 77.8% among generated responses. The reported average response-time measure was approximately 10–40 seconds, and two syntax errors were observed. These results indicate that the prototype can provide a useful code-generation workflow, while also demonstrating that generated output requires review and testing. Because the evaluation contains only 10 test cases, the findings are preliminary and should not be generalized to all programming tasks or AI models.",
+    keywords: [
+      "Artificial Intelligence",
+      "Generative AI",
+      "Natural Language Processing",
+      "Large Language Models",
+      "Code Generation",
+      "Software Development",
+      "Program Correctness",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=10PtIJTzi7Vv2ROEPxNN0M7WNs8-odWJH",
+  },
 ];
 
 /* ──────────────────────── VIEW STATES ─────────────────────── */
@@ -226,14 +606,22 @@ type View = "list" | "detail" | "fullpaper";
 
 /* ─────────────────────── HELPER COMPONENTS ────────────────── */
 
-function Badge({ children, variant = "default" }: { children: ReactNode; variant?: "default" | "domain" | "id" }) {
+function Badge({
+  children,
+  variant = "default",
+}: {
+  children: ReactNode;
+  variant?: "default" | "domain" | "id";
+}) {
   const cls = {
     default: "bg-secondary text-secondary-foreground border border-border",
     domain: "bg-primary/10 text-primary border border-primary/20",
     id: "bg-muted text-muted-foreground border border-border font-mono",
   }[variant];
   return (
-    <span className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium ${cls}`}>
+    <span
+      className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium ${cls}`}
+    >
       {children}
     </span>
   );
@@ -260,7 +648,9 @@ function AuthorTag({ author }: { author: Author }) {
             {author.role}
           </span>
         </div>
-        {author.details && <p className="text-xs text-muted-foreground/80 mt-0.5">{author.details}</p>}
+        {author.details && (
+          <p className="text-xs text-muted-foreground/80 mt-0.5">{author.details}</p>
+        )}
       </div>
     </div>
   );
@@ -311,12 +701,12 @@ function PaperCard({
         <span className="text-foreground font-medium">{correspondingAuthor.name}</span>
         {coAuthors.length > 0 && (
           <span>
-            {" "}
-            et al.{" "}
-            <span className="text-xs">
-              (+{coAuthors.length} co-author{coAuthors.length > 1 ? "s" : ""})
-            </span>
+            {", "}
+            {coAuthors.map((a) => a.name).join(", ")}
           </span>
+        )}
+        {paper.guide && (
+          <span className="text-xs text-muted-foreground/80"> · Guide: {paper.guide}</span>
         )}
       </p>
 
@@ -338,7 +728,10 @@ function PaperCard({
       {/* Keywords */}
       <div className="flex flex-wrap gap-1.5 mb-4">
         {paper.keywords.slice(0, 4).map((kw) => (
-          <span key={kw} className="text-xs px-2 py-0.5 rounded bg-secondary text-secondary-foreground border border-border">
+          <span
+            key={kw}
+            className="text-xs px-2 py-0.5 rounded bg-secondary text-secondary-foreground border border-border"
+          >
             {kw}
           </span>
         ))}
@@ -427,7 +820,7 @@ function PaperDetail({
               </p>
               <div>
                 {paper.authors.map((a) => (
-                  <AuthorTag key={a.email} author={a} />
+                  <AuthorTag key={`${a.name}-${a.role}`} author={a} />
                 ))}
               </div>
             </div>
@@ -524,13 +917,7 @@ function PaperDetail({
 
 /* ──────────────────────── FULL PAPER VIEW ─────────────────── */
 
-function FullPaperView({
-  paper,
-  onBack,
-}: {
-  paper: ResearchPaper;
-  onBack: () => void;
-}) {
+function FullPaperView({ paper, onBack }: { paper: ResearchPaper; onBack: () => void }) {
   return (
     <div className="max-w-4xl mx-auto">
       {/* Back */}
@@ -600,10 +987,12 @@ function FullPaperView({
         {/* Google Drive embed — convert open link to preview/embed */}
         <div className="relative w-full" style={{ paddingBottom: "75%" }}>
           <iframe
-            src={paper.pdfUrl.replace(
-              "https://drive.google.com/open?id=",
-              "https://drive.google.com/file/d/"
-            ) + "/preview"}
+            src={
+              paper.pdfUrl.replace(
+                "https://drive.google.com/open?id=",
+                "https://drive.google.com/file/d/",
+              ) + "/preview"
+            }
             title={`Full paper: ${paper.title}`}
             className="absolute inset-0 w-full h-full border-0"
             allow="autoplay"
@@ -632,24 +1021,41 @@ function FullPaperView({
 
 function DigitalLibraryPage() {
   const [query, setQuery] = useState("");
+  const [selectedDomain, setSelectedDomain] = useState<string>("All");
   const [view, setView] = useState<View>("list");
   const [activePaper, setActivePaper] = useState<ResearchPaper | null>(null);
 
-  /* Search logic: by ID, title, author name */
+  const domains = useMemo(() => ["All", ...new Set(PAPERS.map((p) => p.domain))], []);
+
+  /* Search logic: multi-term matching across ID, title, authors, roll numbers, guide, domain, keywords, abstract, dates */
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return PAPERS;
-    return PAPERS.filter(
-      (p) =>
-        p.id.toLowerCase().includes(q) ||
-        p.title.toLowerCase().includes(q) ||
-        p.authors.some((a) => a.name.toLowerCase().includes(q)) ||
-        p.domain.toLowerCase().includes(q) ||
-        p.keywords.some((k) => k.toLowerCase().includes(q)) ||
-        p.publishedOn.toLowerCase().includes(q) ||
-        (p.guide && p.guide.toLowerCase().includes(q))
-    );
-  }, [query]);
+    const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    return PAPERS.filter((p) => {
+      const matchesDomain = selectedDomain === "All" || p.domain === selectedDomain;
+      if (!matchesDomain) return false;
+      if (tokens.length === 0) return true;
+
+      const haystack = [
+        p.id,
+        p.title,
+        p.domain,
+        p.institution,
+        p.department ?? "",
+        p.city,
+        p.state,
+        p.guide ?? "",
+        p.submittedOn,
+        p.publishedOn,
+        p.abstract,
+        ...p.keywords,
+        ...p.authors.flatMap((a) => [a.name, a.email ?? "", a.details ?? ""]),
+      ]
+        .join(" ")
+        .toLowerCase();
+
+      return tokens.every((token) => haystack.includes(token));
+    });
+  }, [query, selectedDomain]);
 
   const handleViewDetail = (paper: ResearchPaper) => {
     setActivePaper(paper);
@@ -689,8 +1095,9 @@ function DigitalLibraryPage() {
             Research Publications
           </h1>
           <p className="text-muted-foreground max-w-2xl text-base leading-relaxed">
-            Peer-reviewed research papers published through GetSetAI Innovations. Browse, search, and
-            download open-access publications in AI, Machine Learning, and emerging technologies.
+            Peer-reviewed research papers published through GetSetAI Innovations. Browse, search,
+            and download open-access publications in AI, Machine Learning, and emerging
+            technologies.
           </p>
 
           {/* Stats row */}
@@ -709,24 +1116,40 @@ function DigitalLibraryPage() {
             <span className="flex items-center gap-1.5">
               <Building2 className="w-4 h-4" />
               <strong className="text-foreground">
-                {[...new Set(PAPERS.map((p) => p.institution))].length}
+                {
+                  [
+                    ...new Set(
+                      PAPERS.map((p) =>
+                        p.institution.split(",")[0]!.split("(")[0]!.trim().toLowerCase(),
+                      ),
+                    ),
+                  ].length
+                }
               </strong>{" "}
-              Institution
+              {[
+                ...new Set(
+                  PAPERS.map((p) =>
+                    p.institution.split(",")[0]!.split("(")[0]!.trim().toLowerCase(),
+                  ),
+                ),
+              ].length === 1
+                ? "Institution"
+                : "Institutions"}
             </span>
           </div>
         </div>
 
-        {/* ── SEARCH BAR (always visible) ── */}
+        {/* ── SEARCH BAR & DOMAIN FILTERS ── */}
         {view === "list" && (
-          <div className="mb-8">
+          <div className="mb-8 space-y-4">
             <div className="relative max-w-2xl">
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground pointer-events-none" />
               <input
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search by Paper ID, title, author name, or keyword…"
-                className="w-full pl-11 pr-4 py-3.5 rounded-xl border border-border bg-secondary text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
+                placeholder="Search by Paper ID, title, author, roll no., guide, or keyword…"
+                className="w-full pl-11 pr-10 py-3.5 rounded-xl border border-border bg-secondary text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary/60 transition-all"
                 aria-label="Search research papers"
               />
               {query && (
@@ -740,15 +1163,38 @@ function DigitalLibraryPage() {
               )}
             </div>
 
+            {/* Domain filter chips */}
+            <div className="flex flex-wrap items-center gap-2">
+              {domains.map((domain) => {
+                const active = selectedDomain === domain;
+                return (
+                  <button
+                    key={domain}
+                    onClick={() => setSelectedDomain(domain)}
+                    className={`px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors ${
+                      active
+                        ? "bg-primary text-primary-foreground border-primary"
+                        : "bg-secondary/60 text-muted-foreground border-border hover:text-foreground hover:bg-secondary"
+                    }`}
+                  >
+                    {domain}
+                  </button>
+                );
+              })}
+            </div>
+
             {/* Search result count */}
-            {query.trim() && (
-              <p className="mt-3 text-sm text-muted-foreground">
+            {(query.trim() || selectedDomain !== "All") && (
+              <p className="text-sm text-muted-foreground">
                 {results.length === 0 ? (
-                  <span className="text-destructive">No papers matched "{query}"</span>
+                  <span className="text-destructive">
+                    No papers matched{query.trim() ? ` "${query}"` : ""}
+                  </span>
                 ) : (
                   <span>
-                    Showing <strong className="text-foreground">{results.length}</strong> result
-                    {results.length > 1 ? "s" : ""} for "{query}"
+                    Showing <strong className="text-foreground">{results.length}</strong> of{" "}
+                    {PAPERS.length} papers
+                    {query.trim() ? ` for "${query}"` : ""}
                   </span>
                 )}
               </p>
@@ -773,10 +1219,13 @@ function DigitalLibraryPage() {
                   Try searching by a different Paper ID, author name, or keyword.
                 </p>
                 <button
-                  onClick={() => setQuery("")}
+                  onClick={() => {
+                    setQuery("");
+                    setSelectedDomain("All");
+                  }}
                   className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-border text-sm text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
                 >
-                  Clear Search
+                  Clear Filters
                 </button>
               </div>
             )}
@@ -784,11 +1233,7 @@ function DigitalLibraryPage() {
         )}
 
         {view === "detail" && activePaper && (
-          <PaperDetail
-            paper={activePaper}
-            onBack={handleBackToList}
-            onReadMore={handleReadMore}
-          />
+          <PaperDetail paper={activePaper} onBack={handleBackToList} onReadMore={handleReadMore} />
         )}
 
         {view === "fullpaper" && activePaper && (

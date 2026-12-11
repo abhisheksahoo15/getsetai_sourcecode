@@ -32,6 +32,7 @@ export function DigitalLibraryWelcomeModal() {
       // In case localStorage is blocked in private browsing
       console.warn("Storage check skipped:", e);
     }
+    return undefined;
   }, []);
 
   const handleClose = () => {
@@ -99,7 +100,8 @@ export function DigitalLibraryWelcomeModal() {
 
             <p className="text-sm text-neutral-300 leading-relaxed mb-4">
               Explore fantastic peer-reviewed research papers in Artificial Intelligence, Machine
-              Learning, Resume Screening, and Autonomous Exam Assistance, published with full academic rigor.
+              Learning, Resume Screening, and Autonomous Exam Assistance, published with full
+              academic rigor.
             </p>
 
             {/* Red Urgent Deadline Banner & Submission Callout */}
@@ -111,7 +113,8 @@ export function DigitalLibraryWelcomeModal() {
                     Publish your research paper in GetSetAI Digital Library
                   </p>
                   <p className="text-xs font-semibold text-red-300 mt-1">
-                    Deadline: <span className="text-white underline font-extrabold">2nd December 2026</span>
+                    Deadline:{" "}
+                    <span className="text-white underline font-extrabold">2nd December 2026</span>
                   </p>
                   <div className="mt-3">
                     <a
