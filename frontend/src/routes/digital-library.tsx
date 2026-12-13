@@ -598,6 +598,303 @@ const PAPERS: ResearchPaper[] = [
     ],
     pdfUrl: "https://drive.google.com/open?id=10PtIJTzi7Vv2ROEPxNN0M7WNs8-odWJH",
   },
+  {
+    id: "GSA-2026-011",
+    title:
+      "Paisa Saathi: A Rules-First Reconciliation and Anomaly-Flagging Framework for Small-Merchant UPI Records",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Srijan Sahu",
+        email: "srijansahu04@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Ayush Pathak",
+        email: "ayushpathak4650@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Shibi Bijo",
+        email: "shibijo09085@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Vithala Venkata Sai Hari Sphurti",
+        email: "vithalavenkatasaiharisphurti@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Small merchants across India increasingly rely on Unified Payments Interface (UPI) transactions for daily commerce, yet manual ledger matching against bank statements and payment app logs often leads to missed settlements, duplicate entries, and undetected discrepancies. This paper presents Paisa Saathi, a rules-first reconciliation and anomaly-flagging framework tailored for small-merchant UPI transaction records. By combining deterministic matching rules—across transaction timestamps, UTR identifiers, amounts, and merchant references—with interpretable anomaly detection for irregular voids, split payments, and settlement delays, the framework provides transparent, audit-ready financial reconciliation without requiring complex enterprise accounting infrastructure.",
+    keywords: [
+      "UPI Reconciliation",
+      "Anomaly Detection",
+      "Rules-First Framework",
+      "FinTech",
+      "Small-Merchant Analytics",
+      "Transaction Auditing",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1GkJfj4aM522-J5YhxQz4YEshcfgdVHKO",
+  },
+  {
+    id: "GSA-2026-012",
+    title:
+      "PRAHARI: An Integrated Machine-Learning and NLP Framework for Flood-Risk Assessment and Citizen Emergency-Report Triage",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bilaspur",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Archit Gadkari",
+        email: "architgadkari04@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Akshat Kumar Dixit",
+        email: "akshatkumardixit1683@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Apan Verma",
+        email: "arpan25622@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Samriddhi Pandey",
+        email: "psamriddhi355@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Timely disaster preparedness and emergency response during flood events require both proactive risk estimation and rapid prioritization of incoming citizen distress reports. This paper introduces PRAHARI, an integrated machine learning and Natural Language Processing (NLP) framework designed for flood-risk assessment and automated citizen emergency-report triage. The predictive module evaluates hydrological, meteorological, and terrain indicators to estimate regional flood risk, while the NLP triage pipeline classifies, deduplicates, and prioritizes unstructured citizen reports by urgency, location, and resource need to assist emergency response teams in coordinating faster, data-informed relief operations.",
+    keywords: [
+      "Flood-Risk Assessment",
+      "Emergency-Report Triage",
+      "Machine Learning",
+      "Natural Language Processing",
+      "Disaster Management",
+      "PRAHARI",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1770ndn7fgOidBZs453W6Sge8qjVuViNC",
+  },
+  {
+    id: "GSA-2026-013",
+    title: "InterviewIQ",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus (SSTC), Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Abhigya Donkada",
+        email: "abhigyadonkada74@gmail.com",
+        role: "Corresponding",
+      },
+    ],
+    abstract:
+      "Preparing for technical and behavioral job interviews requires structured practice, realistic questioning, and actionable feedback—resources that are often inaccessible or expensive for students and early-career candidates. This paper presents InterviewIQ, an AI-driven interview preparation and evaluation platform that conducts adaptive mock interviews tailored to a candidate's target role, resume, and technical domain. Leveraging large language models and structured rubric evaluation, the system analyzes candidate responses for technical accuracy, clarity, and problem-solving depth, delivering targeted improvement insights and readiness tracking to help learners build confidence for real-world hiring assessments.",
+    keywords: [
+      "AI Mock Interviews",
+      "Interview Preparation",
+      "Artificial Intelligence",
+      "NLP",
+      "Candidate Evaluation",
+      "Career Readiness",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1PhMcA8S_NNuDRVdVlgA3Qt0mM0-tdQfl",
+  },
+  {
+    id: "GSA-2026-014",
+    title:
+      "Kasauti : A LangGraph Based Multi Agent Framework for Specification Driven Code Generation and Independent Verification",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Durg",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Parth Sarthi Dalai",
+        email: "parthdalai30@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Owaise Ahmed",
+        email: "owaiseahmed42@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Single-pass LLM code generators frequently produce implementations that drift from formal requirements or miss edge cases when the same model both writes and evaluates its own output. This paper introduces Kasauti, a LangGraph-based multi-agent framework for specification-driven code generation and independent verification. By orchestrating dedicated agents for specification parsing, modular code synthesis, adversarial test generation, and isolated verification, Kasauti enforces explicit separation between generation and evaluation. Iterative feedback loops route verified failures back to synthesis until acceptance criteria are satisfied, improving reliability, requirement traceability, and trustworthiness in automated software engineering.",
+    keywords: [
+      "LangGraph",
+      "Multi-Agent Systems",
+      "Code Generation",
+      "Independent Verification",
+      "Specification-Driven Development",
+      "Large Language Models",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1NUizNnQS_iBUhSCLJYLYQAkcDP2m8CB6",
+  },
+  {
+    id: "GSA-2026-015",
+    title: "AI Stock Market Prediction",
+    domain: "Computer Science & Engineering",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Yaman Kumar Yadav",
+        email: "yk7119293@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Nitesh Yadav",
+        email: "niteshyadav792004@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Vivek Vishwakarma",
+        email: "vivekvishwakarma2254@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Tushar Mahilane",
+        email: "yk7119293@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Financial markets exhibit high volatility, non-linearity, and sensitivity to historical price trends and technical indicators, making accurate forecasting a challenging analytical task. This paper presents an AI Stock Market Prediction system that applies machine learning and time-series forecasting models to analyze historical equity prices, moving averages, volume dynamics, and momentum indicators. Through structured data preprocessing, feature engineering, and interactive trend visualization, the platform provides decision-support insights into short- and medium-term market movements while highlighting the inherent uncertainty and risk factors of financial forecasting.",
+    keywords: [
+      "Stock Market Prediction",
+      "Time-Series Forecasting",
+      "Machine Learning",
+      "Financial Analytics",
+      "Technical Indicators",
+      "Predictive Modeling",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1E5Fc-bUW6xzk6g0i3405bu-oQG2xp8K8",
+  },
+  {
+    id: "GSA-2026-016",
+    title: "AI-BASED FOOD DEMAND FORECASTING FOR FOOD-WASTE REDUCTION",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 12, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Manas Agrawal",
+        email: "manasagrawal043@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Ayush Kumar",
+        email: "ayushtandon314@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Priyanshu Ranjan",
+        email: "Pr661306@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Prateek Kumar Saurav",
+        email: "pratikkrsaurav199@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Inaccurate demand estimation across cafeterias, restaurants, and institutional food-service operations contributes significantly to perishable inventory spoilage and avoidable food waste. This paper proposes an AI-Based Food Demand Forecasting system designed to predict meal and ingredient demand using historical consumption records, day-of-week patterns, seasonal trends, and event schedules. By equipping kitchen and procurement managers with granular demand forecasts and inventory alerts, the framework supports smarter batch preparation, reduces overproduction, lowers operational costs, and promotes sustainable food-resource management.",
+    keywords: [
+      "Food Demand Forecasting",
+      "Food-Waste Reduction",
+      "Machine Learning",
+      "Time-Series Analytics",
+      "Sustainable Operations",
+      "Inventory Optimization",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1nQFTlZWOOnIbeH1vmKZRfurh8oUXgwWF",
+  },
+  {
+    id: "GSA-2026-017",
+    title: "CyberSentinel",
+    domain: "Cybersecurity",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 13, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Harshita Rathore",
+        email: "harshitta2226@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Pranil Kumar Walwandre",
+        email: "pranil1234kumar@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Modern organizations and individual users face an expanding landscape of cyber threats—including phishing campaigns, malicious URLs, suspicious system activity, and unauthorized access attempts—that demand continuous monitoring and rapid triage. This paper introduces CyberSentinel, an intelligent cybersecurity monitoring and threat-detection platform built to identify and alert on anomalous security events in real time. By combining automated threat signature checks, behavioral indicators, and centralized incident visibility, CyberSentinel strengthens defensive posture and helps operators detect, analyze, and respond to security risks proactively.",
+    keywords: [
+      "Cybersecurity",
+      "Threat Detection",
+      "Security Monitoring",
+      "Incident Triage",
+      "CyberSentinel",
+      "Network Defense",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=15e1FsedeJJNlBjBKsgeZzfAFbGuOXGDR",
+  },
+  {
+    id: "GSA-2026-018",
+    title: "Design and Development of an Autonomous Obstacle Avoidance Robot",
+    domain: "Robotics & Automation",
+    institution: "Shri Shankaracharya Technical Campus (SSTC), Bhilai",
+    state: "Chhattisgarh",
+    city: "Durg",
+    submittedOn: "December 13, 2026",
+    publishedOn: "13th December 2026",
+    authors: [
+      {
+        name: "Akshay Rajpurohit",
+        email: "27akshay24@gmail.com",
+        role: "Corresponding",
+      },
+    ],
+    abstract:
+      "Autonomous mobile navigation in dynamic indoor and outdoor environments requires reliable real-time sensing, collision avoidance, and responsive motor control without continuous human intervention. This paper presents the design and development of an Autonomous Obstacle Avoidance Robot integrating embedded microcontroller logic, distance-sensing hardware, and real-time path-correction algorithms. When obstacles are detected within predefined safety thresholds, the control unit dynamically evaluates surrounding clearances and steers the differential-drive chassis along collision-free trajectories, demonstrating a compact, cost-effective robotic platform suitable for educational, warehousing, and automated inspection tasks.",
+    keywords: [
+      "Autonomous Robot",
+      "Obstacle Avoidance",
+      "Robotics & Automation",
+      "Embedded Systems",
+      "Sensor Fusion",
+      "Navigation Control",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1pAvloEFVOPfs6KudZG37dV_j0jRNTTbZ",
+  },
 ];
 
 /* ──────────────────────── VIEW STATES ─────────────────────── */
