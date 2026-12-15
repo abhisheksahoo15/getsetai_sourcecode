@@ -895,6 +895,120 @@ const PAPERS: ResearchPaper[] = [
     ],
     pdfUrl: "https://drive.google.com/open?id=1pAvloEFVOPfs6KudZG37dV_j0jRNTTbZ",
   },
+  {
+    id: "GSA-2026-019",
+    title: "AutoEIT: AI-Powered Automated Scoring of Spanish Elicited Imitation Task Responses",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 14, 2026",
+    publishedOn: "15th December 2026",
+    authors: [
+      {
+        name: "Ayush Panda",
+        email: "ayushpanda016@gmail.com",
+        role: "Corresponding",
+      },
+    ],
+    abstract:
+      "Elicited Imitation Tasks (EIT) are widely used in second-language acquisition research and proficiency assessment to measure learners' implicit grammatical and phonological competence, yet manual rubric scoring of spoken responses is slow and subject to inter-rater variability. This paper presents AutoEIT, an AI-powered automated scoring system for Spanish Elicited Imitation Task responses. Combining automatic speech recognition, normalized lexical and syntactic alignment, and transformer-based semantic evaluation, AutoEIT transcribes learner utterances and assigns rubric-consistent proficiency scores with transparent error breakdowns, enabling scalable, objective, and reproducible language assessment.",
+    keywords: [
+      "AutoEIT",
+      "Automated Scoring",
+      "Spanish Elicited Imitation",
+      "Speech Recognition",
+      "Natural Language Processing",
+      "Language Assessment",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1ayLAJZZ_88h-uaR9TGVoZwms8PrvihVC",
+  },
+  {
+    id: "GSA-2026-020",
+    title: "Phishing Detection: A Multi-Module Cybersecurity Threat Analysis and Detection System",
+    domain: "Cybersecurity",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 14, 2026",
+    publishedOn: "15th December 2026",
+    authors: [
+      {
+        name: "Swarna Verma",
+        email: "swarnaverma1805@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Jatin Naidu",
+        email: "jatinnaidu187@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Ujjwal Upadhyay",
+        email: "ujjwalupadhyay045@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Ankita Bedarkar",
+        email: "ankita.bedarkar10@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Phishing remains one of the most pervasive social-engineering attack vectors targeting individuals and organizations through deceptive URLs, spoofed web pages, and fraudulent email payloads. Single-signal filters often fail against newly registered domains, obfuscated links, and dynamic impersonation tactics. This paper presents a multi-module cybersecurity threat analysis and phishing detection system that evaluates suspicious URLs, domain and SSL metadata, lexical patterns, and page-content indicators in a unified pipeline. By combining rule-based heuristics with machine learning classification and interpretable risk scoring, the platform enables rapid identification and triage of phishing threats before users compromise sensitive credentials.",
+    keywords: [
+      "Phishing Detection",
+      "Cybersecurity",
+      "Threat Analysis",
+      "URL Classification",
+      "Machine Learning",
+      "Social Engineering Defense",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1D-Je3mAiX0kmGWtDGel2QlA1YLeCgES_",
+  },
+  {
+    id: "GSA-2026-021",
+    title: "Banking Analytics Dashboard",
+    domain: "Computer Science & Engineering",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 14, 2026",
+    publishedOn: "15th December 2026",
+    authors: [
+      {
+        name: "Ashmit Choudhary",
+        email: "ashmitchoudhary85@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Khadaha Vishal Suresh",
+        email: "vishalsuresh@sspubhilai.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Kunal Singh",
+        email: "thakurkunal781@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Mohammed Ayaan Khan",
+        email: "mayaankhan@sspubhilai.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Modern banking and financial institutions generate vast volumes of transactional, credit, customer, and branch-performance data across disconnected reporting systems, making timely operational oversight difficult. This paper presents a Banking Analytics Dashboard designed to consolidate key financial metrics—including deposit and loan trends, customer segmentation, delinquency risk indicators, transaction volumes, and branch KPIs—into an interactive visual workspace. Through structured data aggregation, dynamic filtering, and clear visual reporting, the platform empowers financial analysts and decision-makers to monitor portfolio health, uncover behavioral trends, and support data-driven banking operations.",
+    keywords: [
+      "Banking Analytics",
+      "Interactive Dashboard",
+      "Financial Data Visualization",
+      "Risk & KPI Monitoring",
+      "Business Intelligence",
+      "Decision Support",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1iLTpVF3oTvof3XjrgM2dLtHQm0GsYR9Z",
+  },
 ];
 
 /* ──────────────────────── VIEW STATES ─────────────────────── */
