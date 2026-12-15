@@ -1009,6 +1009,133 @@ const PAPERS: ResearchPaper[] = [
     ],
     pdfUrl: "https://drive.google.com/open?id=1iLTpVF3oTvof3XjrgM2dLtHQm0GsYR9Z",
   },
+  {
+    id: "GSA-2026-022",
+    title:
+      "IoT-Based Industrial Monitoring System Using an Arduino-Controlled Camera Turret with YOLO-Based Object Detection",
+    domain: "Internet of Things (IoT)",
+    institution: "Shri Shankaracharya Technical Campus (SSTC), Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 15, 2026",
+    publishedOn: "16th December 2026",
+    authors: [
+      {
+        name: "Divyansh Mishra",
+        email: "techpython2962@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Mohammad Shahid Alam",
+        email: "sk7066954@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "S Siva Rama Krishna",
+        email: "sivarama0309@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Satvik Chandraker",
+        email: "shinobisatvik@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Industrial facilities require continuous visual surveillance and automated hazard awareness across expansive shop-floor zones where fixed cameras leave coverage blind spots. This paper presents an IoT-based industrial monitoring system integrating a pan-tilt Arduino-controlled camera turret with real-time YOLO-based object detection. Live video frames captured by the actuated turret are processed by a lightweight YOLO computer vision pipeline to detect personnel, machinery, safety gear, and unauthorized intrusions, while dynamically steering the camera to track targets and stream alerts over an IoT telemetry interface for proactive industrial safety management.",
+    keywords: [
+      "Internet of Things",
+      "Industrial Monitoring",
+      "Arduino Camera Turret",
+      "YOLO Object Detection",
+      "Computer Vision",
+      "Smart Surveillance",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1ReZk536-sUruwfzWrobTC5-1jiqfKuvt",
+  },
+  {
+    id: "GSA-2026-023",
+    title:
+      "DeepGuard AI: A Hybrid Multimodal Framework for Robust and Explainable Audio-Visual Deepfake Detection",
+    domain: "Artificial Intelligence & Machine Learning",
+    institution: "Shri Shankaracharya Technical Campus, Junwani, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 15, 2026",
+    publishedOn: "16th December 2026",
+    authors: [
+      {
+        name: "Pranaw Lal",
+        email: "pranawlal22@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Aradhya Verma",
+        email: "aradhyaverma@sspubhilai.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Raj Choudhary",
+        email: "rajchoudhary43159@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Rapid advances in generative audio and video synthesis have made manipulated media increasingly convincing, posing serious risks to digital trust, media integrity, and identity security. Single-modality detectors often degrade under compression artifacts or cross-modal forgery where either voice or facial movement is altered independently. This paper introduces DeepGuard AI, a hybrid multimodal framework for robust and explainable audio-visual deepfake detection. By extracting complementary spatial-temporal facial cues alongside spectral and prosodic audio representations, fusing cross-modal consistency features, and surfacing visual and acoustic attribution explanations, DeepGuard AI delivers reliable forgery detection with transparent forensic evidence.",
+    keywords: [
+      "Deepfake Detection",
+      "Multimodal AI",
+      "Explainable AI",
+      "Audio-Visual Forensics",
+      "Deep Learning",
+      "DeepGuard AI",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1YEfghNzsBFA3aK4V_JYzQnWdJpU2Mgww",
+  },
+  {
+    id: "GSA-2026-024",
+    title:
+      "CTI-Dash: A Unified Multi-Source Desktop Platform for Automated Triage of Indicators of Compromise",
+    domain: "Cybersecurity",
+    institution: "Shri Shankaracharya Technical Campus, Bhilai",
+    state: "Chhattisgarh",
+    city: "Bhilai",
+    submittedOn: "December 15, 2026",
+    publishedOn: "16th December 2026",
+    authors: [
+      {
+        name: "Harsh Kumar",
+        email: "harshku2694@gmail.com",
+        role: "Corresponding",
+      },
+      {
+        name: "Vansh Kumar Pandey",
+        email: "vvanshpandey20@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Khushal Sao",
+        email: "khushalsao28@gmail.com",
+        role: "Co-Author",
+      },
+      {
+        name: "Akshat Pandey",
+        email: "akshat170905@gmail.com",
+        role: "Co-Author",
+      },
+    ],
+    abstract:
+      "Security operations analysts routinely investigate suspicious IP addresses, domains, file hashes, and URLs across multiple disconnected threat-intelligence portals, slowing incident triage and increasing alert fatigue. This paper presents CTI-Dash, a unified multi-source desktop platform for automated triage of Indicators of Compromise (IoCs). CTI-Dash aggregates enrichment data across heterogeneous threat-intelligence feeds, normalizes reputation verdicts, computes composite severity scores, and presents correlated context inside an analyst-friendly desktop interface, streamlining incident investigation and accelerating response workflows.",
+    keywords: [
+      "Cyber Threat Intelligence",
+      "Indicators of Compromise",
+      "Automated Triage",
+      "Security Operations",
+      "CTI-Dash",
+      "Cybersecurity",
+    ],
+    pdfUrl: "https://drive.google.com/open?id=1zsBMyfeOP-QHg3PieXWsoxAO_6kjCcI_",
+  },
 ];
 
 /* ──────────────────────── VIEW STATES ─────────────────────── */
